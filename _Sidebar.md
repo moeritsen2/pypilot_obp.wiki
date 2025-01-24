@@ -1,4 +1,2 @@
-Intro
-Doku
-Downloads
-Bauteilliste
+* Downloads
+* Bauteilliste
