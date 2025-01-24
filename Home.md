@@ -4,7 +4,7 @@
 Pypilot ist ein Autopilot für Boote, der entwickelt wurde von Sean d'Epagnier.
 Software, Schaltpläne und Dokumentation stehen frei als Open Source zur Verfügung und können auf der [Website von Pypilot](https://pypilot.org/)eingesehen werden ().
 
-## In dieser Dokumentation soll ein Aufbau vorgeschlagen werden, der an einigen Stellen vom Original abweicht:
+In dieser Dokumentation soll ein Aufbau vorgeschlagen werden, der an einigen Stellen vom Original abweicht:
 
 ### 1. Gemeinsamkeiten: 
   Dieser Pypilot ist für eine Pinnensteuerung auf Booten bis ca. 34Fuss ausgelegt
