@@ -1,5 +1,3 @@
-![](Ueberblick.PNG)Der gesamte Aufbau:
+Der gesamte Aufbau:
 
-Ueberblick.PNG
-
-![](Ueberblick.PNG)
+![Überblick](https://github.com/moeritsen2/pypilot_obp/blob/main/Ueberblick.PNG)
