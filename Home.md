@@ -19,9 +19,8 @@ In dieser Dokumentation soll ein Aufbau vorgeschlagen werden, der an einigen Ste
 *   Dann ist die Schaltung der Optokoppler vom Original-HAT übernommen worden.
 *   Für eine längere I2C-Verbindung zum 9-Achsen-Gyro ist die [Schaltung von Andreas29](https://open-boat-projects.org/de/pypilot/) verwendet worden, die er im Open Boat Project veröffentlicht hat.
 
-3. Verfügbarkeit von Dokumenten und Hardware
-  Schaltpläne und Platinenentwürfe stehen als KiCad-Projekt zur Verfügung und dürfen für private Zwecke weiter verwendet werden.
-  Die selbst entworfenen Platinen sind verfügbar bei Aisler.
-  Gehäuse-Entwürfe stehen als 3D-Print-oder Fusion360-Dateien zur Verfügung.
-  Eine Bauteilliste findet sich am Ende der Dokumentation.
-   
+### 3. Verfügbarkeit von Dokumenten und Hardware
+*   Schaltpläne und Platinenentwürfe stehen als KiCad-Projekt zur Verfügung und dürfen für private Zwecke weiter verwendet werden.
+*   Die selbst entworfenen Platinen sind verfügbar bei Aisler.
+*   Gehäuse-Entwürfe stehen als 3D-Print-oder Fusion360-Dateien zur Verfügung.
+*   Eine Bauteilliste findet sich am Ende der Dokumentation.    
