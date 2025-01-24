@@ -17,7 +17,7 @@ In dieser Dokumentation soll ein Aufbau vorgeschlagen werden, der an einigen Ste
   
 *   Für den zu verwendenden Raspberry ist eine eigene Aufsatzplatine entworfen worden (HAT), die einmal die Zuleitungen zur Bedieneinheit (GPIOs) enthält.
 *   Dann ist die Schaltung der Optokoppler vom Original-HAT übernommen worden.
-*   Für eine längere I2C-Verbindung zum 9-Achsen-Gyro ist die Schaltung von Andreas29 verwendet worden, die er im Open Boat Project veröffentlicht hat.
+*   Für eine längere I2C-Verbindung zum 9-Achsen-Gyro ist die [Schaltung von Andreas29](https://open-boat-projects.org/de/pypilot/) verwendet worden, die er im Open Boat Project veröffentlicht hat.
 
 3. Verfügbarkeit von Dokumenten und Hardware
   Schaltpläne und Platinenentwürfe stehen als KiCad-Projekt zur Verfügung und dürfen für private Zwecke weiter verwendet werden.
