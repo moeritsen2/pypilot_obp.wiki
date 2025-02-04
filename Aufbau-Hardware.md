@@ -2,6 +2,8 @@ Beschreibung der einzelnen Hardware Einheiten des Pypilot:
 
 ![Überblick über den gesamten Aufbau](https://github.com/moeritsen2/pypilot_obp/blob/main/Ueberblick.PNG)
 
+![](https://github.com/moeritsen2/pypilot_obp/blob/bba16c9f2d2199810e6a800dc269ba62a43367e5/pics/IMG_2764.jpg)
+
 * Gehäuse Zentraleinheit
 
 Gehäuse und Platinen im gemeinsamen Gehäuse.
