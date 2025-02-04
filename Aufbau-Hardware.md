@@ -38,4 +38,6 @@ Der Pypilot benötigt die Daten eines kalibrierten 9-Achsen-Gyros, eienr sogenan
 Durch den auf der HAT-Platine und der Gyroplatine verbauten I2C-Leitungstreiber kann die IMU auch in mehreren Metern Entfernung von der Zentraleinheit an einen Ort eingebaut werden, der möglichst wenig von magnetischen Einflüssen betroffen ist.
 Die Platine ist ein Entwurf des Segeln-Forum-Mitglieds Ohli. Eine Überarbeitung mit Bohrlöchern für den Einbau in ein geeignetes Gehäuse ist geplant.
 
-* Aktuator
+## Aktuator
+
+Der im vorgestellten Aufbau verwendete Aktuator (oder Pinnenantrieb) stammt von der niederländischen Firma [PcNautic](https://pcnautic.com/de/PRODUKTE/pcnautic-bare-Pinnenantrieb). Er besitzt Endlagenschalter und einen Ruderlagengeber, den der Pypilot auswerten kann.
