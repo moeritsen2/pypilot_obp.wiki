@@ -23,7 +23,7 @@ Der On/ Off-Taster aktiviert oder deaktiviert den Autopiloten. Das wird durch de
 
 ![](https://github.com/moeritsen2/pypilot_obp/blob/e4129bb89b3e03260322342824eee87747be137a/pics/%C3%9Cbersicht%20Pypilot%202025/Bedieneinheit%20bezeichnet.PNG)
 
-Um die Bedieneinheit flexibel an Bord auf- oder anzubauen, wird eine Aufnahme der australischen Firma [Railblaza](https://intl.railblaza.com/product-category/base-mounts/starport/) empfohlen. Sie sind robust und preisgünstig. Die Aufnahmekränze passen zudem in Winschenaufnahmen.
+Um die Bedieneinheit flexibel an Bord auf- oder anzubauen, wird eine Aufnahme der australischen Firma [Railblaza](https://intl.railblaza.com/product-category/base-mounts/starport/) empfohlen. Die Produkte dieser Firma sind m.E. robust und preisgünstig. Die Aufnahmekränze passen zudem in Winschenaufnahmen.
 
 Im Bild ist eine Papiervorlage für die Frontplatte des Gehäuses abgebildet. Sie lässt sich ohne weiteres mit einem Laserdrucker auch auf Outdoor-Klebefolien drucken, um eine robuste Frontplattenbeschriftung zu erhalten. Es empfiehlt sich, für den Einsatz in rauen Bedingungen die Frontplatte mit aufgeklebter Folie noch mit Klarlack zu überziehen, um eine wasserfeste Oberfläche zu erzielen. Im Downloadbereich kann die Vorlage heruntergeladen werden.
 
