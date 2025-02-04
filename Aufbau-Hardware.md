@@ -1,9 +1,9 @@
-Beschreibung der einzelnen Hardware Einheiten des Pypilot:
+Hardwarekomponenten des Pypilot:
 
 ![](https://github.com/moeritsen2/pypilot_obp/blob/bba16c9f2d2199810e6a800dc269ba62a43367e5/pics/Ueberblick.PNG)
 
 
-* Gehäuse Zentraleinheit
+* Gehäuse Zentraleinheit mit Buchsen
 
 Gehäuse und Platinen im gemeinsamen Gehäuse.
 Die Motorsteuerung kann mit geringem Aufwand in ein eigenes Gehäuse näher an Stromversorgung und/ oder Aktuator gesetzt werden.
@@ -11,6 +11,8 @@ Dann muss nur die durch Optokoppler gesicherte serielle Verbindung nach außen g
 Das Gehäuse wurde in PLA oder ASA auf einem 3D-Drucker gedruckt, der Entwurf wurde mit Fusion360 entwickelt. 
 
 ![](https://github.com/moeritsen2/pypilot_obp/blob/bba16c9f2d2199810e6a800dc269ba62a43367e5/pics/IMG_2764.jpg)
+
+![](https://github.com/moeritsen2/pypilot_obp/blob/e4129bb89b3e03260322342824eee87747be137a/pics/%C3%9Cbersicht%20Pypilot%202025/Gehaeuse-bezeichnet.PNG)
 
 * Bedieneinheit
 * Gyro
