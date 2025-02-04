@@ -29,7 +29,7 @@ Im Bild ist eine Papiervorlage für die Frontplatte des Gehäuses abgebildet. Si
 
 ## IMU
 
-Der Pypilot benötigt die Daten eines kalibrierten 9-Achsen-Gyros, eienr sogenannten IMU (inertial measurement unit). Wie man die Kalibrierung durchführt, erläutert das Pypilot-Manual.
+Der Pypilot benötigt die Daten eines kalibrierten 9-Achsen-Gyros, eienr sogenannten IMU (inertial measurement unit). Wie man die Kalibrierung durchführt, erläutert das [Pypilot-Manual.](https://pypilot.org/doc/pypilot_user_manual/#calibration-instructions)
 
 ![ohne IMU](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro2.jpg)
 
