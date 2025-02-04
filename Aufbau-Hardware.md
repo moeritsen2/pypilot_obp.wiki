@@ -27,5 +27,15 @@ Um die Bedieneinheit flexibel an Bord auf- oder anzubauen, wird eine Aufnahme de
 
 Im Bild ist eine Papiervorlage für die Frontplatte des Gehäuses abgebildet. Sie lässt sich ohne weiteres mit einem Laserdrucker auch auf Outdoor-Klebefolien drucken, um eine robuste Frontplattenbeschriftung zu erhalten. Es empfiehlt sich, für den Einsatz in rauen Bedingungen die Frontplatte mit aufgeklebter Folie noch mit Klarlack zu überziehen, um eine wasserfeste Oberfläche zu erzielen. Im Downloadbereich kann die Vorlage heruntergeladen werden.
 
-* Gyro
+## IMU
+
+Der Pypilot benötigt die Daten eines kalibrierten 9-Achsen-Gyros, eienr sogenannten IMU (inertial measurement unit). Wie man die Kalibrierung druchführt, erläutert das Pypilot-Manual.
+
+![ohne IMU](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro2.jpg)
+
+![mit IMU ICM 20948](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro1.jpg)
+
+Durch den auf der HAT-Platine und der Gyroplatine verbauten I2C-Leitungstreiber kann die IMU auch in mehreren Metern Entfernung von der Zentraleinheit an einen Ort eingebaut werden, der möglichst wenig von magnetischen Einflüssen betroffen ist.
+Die Platine ist ein Entwurf des Segeln-Forum-Mitglieds Ohli. Eine Überarbeitung mit Bohrlöchern für den Einbau in ein geeignetes Gehäuse ist geplant.
+
 * Aktuator
