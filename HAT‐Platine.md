@@ -1,0 +1,1 @@
+Überblick über den Aufbau des HAT für einen Raspberry 3 oder einen Zero
