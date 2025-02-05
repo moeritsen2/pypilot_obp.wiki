@@ -23,21 +23,45 @@ Zuleitung Aktuator/ Stromversorgung:
 
 
 
-HAT:
+## HAT:
 
-Widerstände
+### Widerstände:
+* 2x 430
+* 2x 2k4
+* 2x 4k7
+* 7x 47k 
 
-Kondensatoren
+### Kondensatoren:
+* 1x 1yF
+* 1x 0.1yF
 
-Anschlussbuchsen:
+### Anschlüsse:
+
+* 1x Wago 218-510
+* 2x Wago 218-506
+* 1x 40polige Buchsenleiste 2reihig 2.54mm
+
+
+ICs:
+* USBLC6-2SC6 (Optokoppler)
+* P82B715 (I2C-Leitungstreiber)
+* DC-DC-Wandler Traco TEL15-1211N
+
+
+## Bedieneinheit:
+* 2x Wago 218-510
+* 1x Wago 218-506
+* Widerstand nach Wahl (200-600)
+* Jumper 2.54mm
+* 2x Taster IP65 mit LED grün
+* 2x Taster IP65 mit LED rot
+* 2x Taster IP65 mit LED gelb
+[Bezug z.B.: ](2x Taster IP65 mit LED grün)
 
 
 
-Bedieneinheit:
+## IMU:
 
 
-IMU:
-
-
-Aktuator:
+## Aktuator:
 
