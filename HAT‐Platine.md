@@ -10,7 +10,9 @@ Die Pull-UP-Widerstände sind laut Aussage von Sean eigentlich unnötig, da die 
 
 Auch sollte die 12V-Versorgung auf dem HAT integriert werden. Ich habe mich für die zwar teure, aber einfach einzubauende und elektrisch saubere Lösung mit einem Traco-DC-DC-Wandler entschieden, der wenig Abwärme produziert - anders als die chinesischen Billig-Wandler-Platinen.
 
-Zusätzlich ist auf der Platine noch eine Möglichkeit enthalten, die Leitung für die Aktivierungs-LED durchzuschleifen. Diese Durchleitung wird aber nicht mehr benötigt. Auf der Platine befinden sich 2 SMD-ICs. Wie man als Hobbyist durchaus erfolgreich SMD-Bauteile auflöten kann, zeigen diese beiden Videos. Vor allem Video 2 hat mir sehr weiter geholfen.
+Zusätzlich ist auf der Platine noch eine Möglichkeit enthalten, die Leitung für die Aktivierungs-LED durchzuschleifen. Diese Durchleitung wird aber nicht mehr benötigt. 
+
+Auf der Platine befinden sich 2 SMD-ICs. Wie man als Hobbyist durchaus erfolgreich SMD-Bauteile auflöten kann, zeigen diese beiden Videos. Vor allem Video 2 hat mir sehr weiter geholfen.
 
 [SMD-Löten "klassisch"](https://www.youtube.com/watch?v=b57vl2nJunY)
 
