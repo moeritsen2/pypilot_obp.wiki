@@ -21,12 +21,19 @@ Wenn sich dann die Weboberfläche von Pypilot auf einem Endgerät im gleichen WL
 1. Erst die IMU, die dann eine Kursangabe auf die Weboberfläche zaubert.
 1. Dann die Bedieneinheit, deren Steuertasten-LEDs beim Start zu leuchten beginnen sollten. Ein Druck auf die On/ Off-Taste sollte den Pypilot - ebenfalls sichtbar auf der Weboberfläche - aktivieren, die LED des Tasters wird erst zu leuchten beginnen, wenn der Motorkontroller angeschlossen ist.
 1. Nun erst auch den Motorkontroller mit dem Aktuator oder vorher das erwähnte Vielfachmessinstrument zur Spannungsüberprüfung. Wenn der Kontroller richtig angeschlossen ist, werden die weißen LEDs auf der Platine anzeigen, dass sich Daten auf der seriellen Leitung bewegen. Wenn nicht, sind meist TX und RX vertauscht. Wenn das läuft, wird der Motorkontroller auf der Weboberfläche erkannt werden und die Aktivierungs-LED des On/OFF-Tasters wird ebenfalls funktionieren.
-1. Wenn nun alle Komponenten grundsätzlich fuinktionieren, geht es ans Kalibireren, Einstellen und Optimieren.
-1. Die Kalibrierung der Beschleunigungs- und Lagesensorik kann wie im Manual beschrieben bereits am Schreibtisch erfolgen. Der Kompass-Sensor wird wirklich erfolgreich erst an Bord erledigt werden können.
+1. Wenn nun alle Komponenten grundsätzlich funktionieren, geht es ans Kalibrieren, Einstellen und Optimieren.
+1. Die Kalibrierung der Beschleunigungs- und Lagesensorik kann wie im Manual beschrieben bereits am Schreibtisch erfolgen. Der Kompass-Sensor wird wirklich erfolgreich erst an Bord kalibriert werden können.
 
-Alle weiteren Einstellungen, wie der Pilot arbeiten soll und kann, sollten mit dem Manula in der Hand an Bord getestet werden. Das gilt auch für die Verbindung mit GPS und Windsensor.
+Alle weiteren Einstellungen, wie der Pilot arbeiten soll und kann, sollten mit dem Manual in der Hand an Bord getestet werden. Das gilt auch für die Verbindungen mit GPS und Windsensor. Grundsätzlich gilt, dass der Pypilot sich automatisch an einem SignalK-Server anmeldet und vn dort Daten bezieht bzw. dorthin liefert. Dazu muss der Pypilot im gleichen Netz laufen. Auch muss man die Anmeldung des Pypilot im SignalK-Server quittieren.
 
 Ein Wort noch zur Datensicherung.
+Es ist nicht so einfach, einmal erzeugte Kalibrierungsdaten und andere Einstellungen des Pypilot an anderer Stelle zu sichern. Es ist allerdings m.E. von großer Bedeutung, um eine zweite SD-Karte fertig eingerichtet zur Verfügung zu haben, sollte die erste defekt werden.
+
+Hier hilf die Open Source Software [FileZilla](https://filezilla-project.org/). Mit ihr lässt sich eine Verbindung auf den Pypilot herstellen. Im versteckten Ordner /.pypilot/ finden sich die Dateien 
+* pypilot.conf
+* hat.conf
+* networking.txt
+Sie enthalten alle wichtigen Einstellungen und können bei einer Neuinstallation einfach mit Filezilla überschrieben werden.
 
 
 
