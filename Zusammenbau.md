@@ -46,6 +46,12 @@ In der originären Konfiguration erreicht man tinypilot mit
 * Username: tc
 * Passwort: pypilot
 
+Auf diese Weise lässt sich ohne größere Linux-Konsolen-Verrenkungen auch ein Update realisieren:
+* Man sichert die genannten 3 Dateien,
+* schreibt ein neues Image auf eine weitere SD-Card,
+* schiebt die SD-Card in den Raspi und startet das neue, frische Tinypilot,
+* überschreibt die 3 Dateien per Filezilla auf dem neuen Tinypilot...
+
 
 
 
