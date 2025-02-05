@@ -18,3 +18,5 @@ R2 ist hier mit 220Ohm bestückt, um die Leuchtstärke der LEDs zu verringern. D
 ![Platine IMU](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro2.jpg)
 
 Die Platine für die IMU stammt wie erwähnt vom Segeln-Forum-Mitglied Ohli. bei dieser Platine, die über ihn (hoffentlich noch) erhältlich ist, müssen Befestigungsbohrungen selbst hergestellt werden. Die Art und Weise, wie im Bild Kabel in die Steckpfosten geführt sind, ist nur für einen schnellen fliegenden Aufbau geeignet. Für einen endültigen Aufbau an Bord sollten **Aderendhülsen** benutzt werden, mindestens eine **Verzinnung** der Kabelenden.
+
+![bestückte IMU-Platine](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro1.jpg)
