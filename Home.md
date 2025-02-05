@@ -18,6 +18,7 @@ In dieser Dokumentation soll ein Aufbau vorgeschlagen werden, der an einigen Ste
 *   Für den zu verwendenden Raspberry ist eine eigene Aufsatzplatine entworfen worden (HAT), die einmal die Zuleitungen zur Bedieneinheit (GPIOs) enthält.
 *   Dann ist die Schaltung der Optokoppler vom Original-HAT übernommen worden.
 *   Für eine längere I2C-Verbindung zum 9-Achsen-Gyro ist die [Schaltung von Andreas29](https://open-boat-projects.org/de/pypilot/) verwendet worden, die er im Open Boat Project veröffentlicht hat. Die IMU (9-Achsen-Gyro) sitzt auf einer Platine, die [Ohli aus dem Segeln-forum](https://www.segeln-forum.de/thread/68916-pypilot/?postID=2599035#post2599035) entworfen hat. 
+* Statt der IBT2-Einheit plus Arduino, wie von Andreas29 seinerzeit vorgestellt, habe ich die originale Motorsteuerung mit integriertem, geflashten Arduino von Sean eingesetzt. Diese Steuerung scheint nach ersten Tests besser zu funktionieren, es gibt zB keine Fehlermeldungen mehr, wenn die Endlage des Aktuators erreicht wurde. Gleichwohl arbeitet das System auch mit einer IBT2-Motorsteuerung.
 
 ### 3. Verfügbarkeit von Dokumenten und Hardware
 *   Schaltpläne und Platinenentwürfe stehen als KiCad-Projekt zur Verfügung und dürfen für private Zwecke weiter verwendet werden.
