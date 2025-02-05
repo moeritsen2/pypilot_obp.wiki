@@ -32,4 +32,4 @@ Die Platine für die IMU stammt wie erwähnt vom Segeln-Forum-Mitglied Ohli. bei
 
 ![bestückte IMU-Platine](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro1.jpg)
 
-Der auf der HAT-Platine befindliche Leitungstreiber P82B715P findet hier sein Gegenstück. hier in einer SIP-Fassung.
+Der auf der HAT-Platine befindliche Leitungstreiber P82B715P findet hier sein Gegenstück. hier in einer DIL-Fassung.
