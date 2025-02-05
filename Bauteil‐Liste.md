@@ -53,6 +53,7 @@ Zuleitung Aktuator/ Stromversorgung:
 
 ## Motorsteuerung:
 [Standard Motor Controller Pypilot](https://shop.openmarine.net/home/28-pypilot-standard-motor-controller.html)
+
 Zur Zeit ist der Motorcontroller nicht lieferbar. Wenn sich mehrere Interessenten finden, kann man gemeinsam an OpenMarine herantreten, um eine eigene Platinenproduktion aufzulegen. Dazu bitte die Kommunikation im Segeln-Forum im Thread [Pypilot](https://www.segeln-forum.de/thread/68916-pypilot/) aufnehmen!
 
 
