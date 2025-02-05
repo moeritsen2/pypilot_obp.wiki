@@ -1,4 +1,4 @@
-# Welcome to the pypilot_obp wiki!
+# Willkommen zum Wiki für den OBP-Pypilot!
 
 
 Pypilot ist ein Autopilot für Boote, der entwickelt wurde von Sean d'Epagnier.
