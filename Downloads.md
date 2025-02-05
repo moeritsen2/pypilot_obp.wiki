@@ -2,17 +2,20 @@ Alle Schaltpläne und Layouts wurden mit KiCad 8.0 entworfen.
 
 ### Schaltpläne:
 [HAT KiCad](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/boards/Pypilot_HatV1.kicad_sch)
+
 [HAT PDF](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/boards/schaltplan_hat.pdf)
 
 [Bedieneinheit KiCad](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/boards/pypilot_%20bedieneinheit_2025.kicad_sch)
+
 [Bedieneinheit PDF](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/boards/Schaltplan_Bedieneinheit.pdf)
 
 ### Board-Layouts:
 [HAT Kicad PCB](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/boards/Pypilot_HatV1.kicad_pcb)
+
 [Bedieneinheit KiCad PCB](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/boards/pypilot_%20bedieneinheit_2025.kicad_pcb)
 
 ### Bedieneinheit-Frontplattenlayout:
-[Bedieneinheit Frontplatte]https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/data/Frontplatte%20Bedieneinheit%20Taster%20V2025.pdf)
+[Bedieneinheit Frontplatte](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/data/Frontplatte%20Bedieneinheit%20Taster%20V2025.pdf)
 
 
 ### Gehäuse:
