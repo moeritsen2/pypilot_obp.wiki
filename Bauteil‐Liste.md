@@ -45,6 +45,9 @@ Zuleitung Aktuator/ Stromversorgung:
 * P82B715 (I2C-Leitungstreiber)
 * DC-DC-Wandler Traco TEL15-1211N
 
+### Platine:
+* [Aisler](https://aisler.net/p/GDPBEWER)
+
 
 ## Bedieneinheit:
 * 2x Wago 218-510
@@ -77,4 +80,7 @@ Zuleitung Aktuator/ Stromversorgung:
 
 ## Aktuator:
 PcNautic [Pinnenantrieb](https://pcnautic.com/de/PRODUKTE/pcnautic-bare-Pinnenantrieb)
+
+### Platine:
+[Aisler](https://aisler.net/p/LPZNSCTT)
 
