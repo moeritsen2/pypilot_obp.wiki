@@ -9,9 +9,12 @@ Zusätzlich ist auf der Platine noch eine Möglichkeit enthalten, die Leitung f�
 
 ![Fertig bestückte Platine](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/HAT-Platine1.jpg)
 
-Über die Anschlussklemmen können dann entsprechende Verbindungen zu IMU und Bedieneinheit realisiert werden. Schaaltpläne und Platinenlayouts befinden sich im Downloadbereich. 
+Über die Anschlussklemmen können dann entsprechende Verbindungen zu IMU und Bedieneinheit realisiert werden. Schaltpläne und Platinenlayouts befinden sich im Downloadbereich. 
 
 ![Platine Bedieneinheit](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/IMG_2758.jpg)
 
+R2 ist hier mit 220Ohm bestückt, um die Leuchtstärke der LEDs zu verringern. Der Widerstand kann dazu per Jumper gebrückt werden.
 
+![Platine IMU](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro2.jpg)
 
+Die Platine für die IMU stammt wie erwähnt vom Segeln-Forum-Mitglied Ohli. bei dieser Platine, die über ihn (hoffentlich noch) erhältlich ist, müssen Befestigungsbohrungen selbst hergestellt werden. Die Art und Weise, wie im Bild Kabel in die Steckpfosten geführt sind, ist nur für einen schnellen fliegenden Aufbau geeignet. Für einen endültigen Aufbau an Bord sollten Aderendhüslen benutzt werden, mindestens eine Verzinnung der Kabelenden.
