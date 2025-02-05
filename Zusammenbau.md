@@ -26,10 +26,11 @@ Wenn sich dann die Weboberfläche von Pypilot auf einem Endgerät im gleichen WL
 
 Alle weiteren Einstellungen, wie der Pilot arbeiten soll und kann, sollten mit dem Manual in der Hand an Bord getestet werden. Das gilt auch für die Verbindungen mit GPS und Windsensor. Grundsätzlich gilt, dass der Pypilot sich automatisch an einem SignalK-Server anmeldet und vn dort Daten bezieht bzw. dorthin liefert. Dazu muss der Pypilot im gleichen Netz laufen. Auch muss man die Anmeldung des Pypilot im SignalK-Server quittieren.
 
-Ein Wort noch zur Datensicherung.
-Es ist nicht so einfach, einmal erzeugte Kalibrierungsdaten und andere Einstellungen des Pypilot an anderer Stelle zu sichern. Es ist allerdings m.E. von großer Bedeutung, um eine zweite SD-Karte fertig eingerichtet zur Verfügung zu haben, sollte die erste defekt werden.
+### Ein Wort noch zur Datensicherung...
 
-Hier hilf die Open Source Software [FileZilla](https://filezilla-project.org/). Mit ihr lässt sich eine Verbindung auf den Pypilot herstellen. Im versteckten Ordner /.pypilot/ finden sich die Dateien 
+Es ist nicht so einfach, einmal erzeugte Kalibrierungsdaten und andere Einstellungen des Pypilot an anderer Stelle zu sichern. Es ist allerdings m.E. von großer Bedeutung, um z.B. eine zweite SD-Karte fertig eingerichtet zur Verfügung zu haben, sollte die erste defekt werden.
+
+Hier hilft die Open Source Software [FileZilla](https://filezilla-project.org/). Mit ihr lässt sich eine Verbindung auf den Pypilot herstellen. Im versteckten Ordner /.pypilot/ finden sich die Dateien 
 * pypilot.conf
 * hat.conf
 * networking.txt
