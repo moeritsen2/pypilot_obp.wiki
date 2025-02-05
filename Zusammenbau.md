@@ -34,6 +34,7 @@ Hier hilft die Open Source Software [FileZilla](https://filezilla-project.org/).
 * pypilot.conf
 * hat.conf
 * networking.txt
+
 Sie enthalten alle wichtigen Einstellungen und können bei einer Neuinstallation einfach mit Filezilla überschrieben werden.
 
 
