@@ -21,6 +21,11 @@ Zuleitung IMU:
 Zuleitung Aktuator/ Stromversorgung: 
 * z.B. Lapp Kabel Ölflex Classic  2x1,5 oder 4x1,5
 
+## CPU:
+* Raspberry Zero 2WH
+* oder Raspberry 3B
+* SD-Karte mind. 16GB
+
 ## HAT:
 
 ### Widerstände:
@@ -45,6 +50,11 @@ Zuleitung Aktuator/ Stromversorgung:
 
 ### Platine:
 * [Aisler](https://aisler.net/p/GDPBEWER)
+
+## Motorsteuerung:
+[Standard Motor Controller Pypilot](https://shop.openmarine.net/home/28-pypilot-standard-motor-controller.html)
+Zur Zeit ist der Motorcontroller nicht lieferbar. Wenn sich mehrere Interessenten finden, kann man gemeinsam an OpenMarine herantreten, um eine eigene Platinenproduktion aufzulegen. Dazu bitte die Kommunikation im Segeln-Forum im Thread [Pypilot](https://www.segeln-forum.de/thread/68916-pypilot/) aufnehmen!
+
 
 ## Bedieneinheit:
 * 2x Wago 218-510
