@@ -19,5 +19,7 @@ Alle Schaltpläne und Layouts wurden mit KiCad 8.0 entworfen.
 
 
 ### Gehäuse:
+[Gehäuse Bedieneinheit Fusion360](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/data/Bedieneinheit%20Pypilot%202025%20v15.f3z)
 
+[Gehäuse Bedieneinheit STEP](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/data/Bedieneinheit%20Pypilot%202025%20v15.step)
 
