@@ -34,11 +34,9 @@ Zuleitung Aktuator/ Stromversorgung:
 * 1x 0.1yF
 
 ### Anschlüsse:
-
 * 1x Wago 218-510
 * 2x Wago 218-506
 * 1x 40polige Buchsenleiste 2reihig 2.54mm
-
 
 ### ICs:
 * USBLC6-2SC6 (Optokoppler)
@@ -48,7 +46,6 @@ Zuleitung Aktuator/ Stromversorgung:
 ### Platine:
 * [Aisler](https://aisler.net/p/GDPBEWER)
 
-
 ## Bedieneinheit:
 * 2x Wago 218-510
 * 1x Wago 218-506
@@ -56,7 +53,8 @@ Zuleitung Aktuator/ Stromversorgung:
 * Jumper 2.54mm
 * 2x Taster IP65 mit LED grün
 * 2x Taster IP65 mit LED rot
-* 2x Taster IP65 mit LED gelb
+* 2x Taster IP65 mit LED gelb 
+
 [Bezug z.B.: ](https://de.aliexpress.com/item/1005001645163918.html?spm=a2g0o.productlist.main.25.1cdecOgvcOgvVe&algo_pvid=6097b12c-957f-4ede-b33e-f4e83bca119f&algo_exp_id=6097b12c-957f-4ede-b33e-f4e83bca119f-12&pdp_npi=4%40dis%21EUR%210.60%210.51%21%21%210.61%210.52%21%40211b65de17387596286297601e7d60%2112000016955479973%21sea%21DE%211906866726%21X&curPageLogUid=2q4uiDFLLx8m&utparam-url=scene%3Asearch%7Cquery_from%3A)
 
 
@@ -71,7 +69,6 @@ Zuleitung Aktuator/ Stromversorgung:
 * 1x 0.1yF
 
 ### Anschlüsse:
-
 * 1x Wago 218-504 o.ä.
 * 2x Buchsenleiste einreihig 4polig
 
@@ -79,8 +76,8 @@ Zuleitung Aktuator/ Stromversorgung:
 * P82B715 (I2C-Leitungstreiber) mit IC-Fassung
 
 ## Aktuator:
-PcNautic [Pinnenantrieb](https://pcnautic.com/de/PRODUKTE/pcnautic-bare-Pinnenantrieb)
+* PcNautic [Pinnenantrieb](https://pcnautic.com/de/PRODUKTE/pcnautic-bare-Pinnenantrieb)
 
 ### Platine:
-[Aisler](https://aisler.net/p/LPZNSCTT)
+* [Aisler](https://aisler.net/p/LPZNSCTT)
 
