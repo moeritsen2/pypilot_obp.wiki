@@ -1,5 +1,6 @@
 * [Überblick](https://github.com/moeritsen2/pypilot_obp/wiki)
 * [Aufbau Hardware](https://github.com/moeritsen2/pypilot_obp/wiki/Aufbau-Hardware)
 * [HAT](https://github.com/moeritsen2/pypilot_obp/wiki/HAT%E2%80%90Platine)
+* [Zusammenbau](https://github.com/moeritsen2/pypilot_obp/wiki/Zusammenbau)
 * [Downloads](https://github.com/moeritsen2/pypilot_obp/wiki/Downloads)
 * [Bauteilliste](https://github.com/moeritsen2/pypilot_obp/wiki/Bauteil%E2%80%90Liste)
