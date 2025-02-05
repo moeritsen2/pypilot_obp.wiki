@@ -12,6 +12,19 @@ Bevor alle Baugruppen zusammengesteckt und verkabelt werden, ist es hilfreich, v
 
 Wenn der Aktuator nicht zur Verfügung steht, reicht es auch, ein Vielfachmessgerät an den entsprechenden Ausgang der Motorsteuerung anzuschließen. Bei "Kursänderungen" wird man sofort eine Veränderung der Spannung am Messgerät beobachten. Wenn nicht, ist etwas defekt.
 
+Grundsätzlich ist es m.E. gut, für den ersten Test nur mit dem Raspberry mit eingeschobener SD-Card zu beginnen, um die Softwareseite Stück für Stück zu testen. Zuvor sollte natürlich das [aktuelle Tinypilot-Image](https://pypilot.org/images/tinypilot_2024_07_17.img.xz) heruntergeladen und auf die SD-Karte geschrieben worden sein. 
+Alternativ lässt sich auch ein Openplotter-Image laden und darauf das Pypilot-PlugIn installieren. In jedem Fall ist es das einfachste, mit der App [Raspberry PI Imager](https://downloads.raspberrypi.org/imager/imager_latest.exe) die SD-Karte zu flashen.
+
+Wie man dann die Software konfiguriert, erläutert einmal das [Pypilot-Manual](https://pypilot.org/doc/pypilot_user_manual/pdf/pypilot_user_manual.pdf), ebenso gibt es das [Pypilot Workbook](https://github.com/pypilot/workbook/wiki), das detailliert hilft.
+
+Wenn sich dann die Weboberfläche von Pypilot auf einem Endgerät im gleichen WLAN aufrufen ließ, kann danach Baugruppe für Baugruppe weiter angeschlossen werden.
+1. Erst die IMU, die dann eine Kursangabe auf die Weboberfläche zaubert.
+1. Dann die Bedieneinheit, deren Steuertasten-LEDs beim Start zu leuchten beginnen sollten. Ein Druck auf die On/ Off-Taste sollte den Pypilot - ebenfalls sichtbar auf der Weboberfläche - aktivieren, die LED des Tasters wird erst zu leuchten beginnen, wenn der Motorkontroller angeschlossen ist.
+1. Nun erst auch den Motorkontroller mit dem Aktuator oder vorher das erwähnte Vielfachmessinstrument zur Spannungsüberprüfung. Wenn der Kontroller richtig angeschlossen ist, werden die weißen LEDs auf der Platine anzeigen, dass sich Daten auf der seriellen Leitung bewegen. Wenn nicht, ist meist TX und RX vertauscht. Wenn das läuft, wird der Motorkontroller auf der Weboberfläche erkannt werden und die Aktivierungs-LED des On/OFF-Tasters wird ebenfalls funktionieren.
+
+
+
+
 
 
 
