@@ -7,7 +7,7 @@ Mein Ansatz war, die Bedieneinheit möglichst schmal zu halten, also eine Hardwa
 Daher habe ich einen eigenen HAT entworfen, der Zugriff auf max. 6 GPIOs bietet. Daüber hinaus sollte die Einbindung der seriellen Schnittstelle für den Motorcontroller per Optokoppler integriert werden, um eine längere störungsfreie Kabelverbindung zwischen Motorcontroller und zentraler Einheit zu ermöglichen. Das gleiche gilt für die Anbindung der IMU, deren I2C-Schnittstelle eigentlich nur Kabelverbindungen bis zu 20 oder 30cm zulässt. Daher ist ein Leitungstreiber für die I2C-Schnittstelle verbaut, der es ermöglicht, die IMU in einem eigenen Gehäuse auch einige Meter entfern an einer magnetisch unkritischen Stelle an Bord zu verbauen.
 Zusätzlich ist auf der Platine noch eine Möglichkeit enthalten, die Leitung für die Aktivierungs-LED durchzuschleifen. Diese Durchleitung wird aber nicht mehr benötigt.
 
-[Fertig bestückte Platine](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/HAT-Platine1.jpg)
+![Fertig bestückte Platine](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/HAT-Platine1.jpg)
 
  
 
