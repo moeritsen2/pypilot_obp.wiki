@@ -1,4 +1,4 @@
-Überblick über den Aufbau des HAT für einen Raspberry 3 oder einen Zero
+### Überblick über den Aufbau des HAT für einen Raspberry 3 oder einen Zero
 
 Der originale HAT von Sean D'Epagnier enthält eine Reihe von Features, die in meinen Augen für einen Betrieb an Bord nicht unbedingt notwendig sind und den Aufbau verkomplizieren. So ist das LCD, das Teil des originalen Hats ist, schlecht bedienbar. Da das HAT inklusive LCD und Raspberry in einem gemeinsamen Gehäuse sitzt, sind die Einbaumöglichkeiten zudem eingeschränkt.
 Interessant für die Zukunft wäre eine Lösung mit einem E-Paper-Display wie dem des OBP-60, das zB per NMEA2K angebunden wird.
