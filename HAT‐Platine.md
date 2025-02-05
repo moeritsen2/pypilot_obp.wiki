@@ -13,7 +13,7 @@ Zusätzlich ist auf der Platine noch eine Möglichkeit enthalten, die Leitung f�
 
 ![Platine Bedieneinheit](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/IMG_2758.jpg)
 
-R2 ist hier mit 220Ohm bestückt, um die Leuchtstärke der LEDs zu verringern. Der Widerstand kann dazu per Jumper gebrückt werden.
+R2 ist hier mit 220Ohm bestückt, um die Leuchtstärke der LEDs zu verringern. Der Widerstand kann darüber hinaus per Jumper gebrückt werden, um die maximale Leuchtkraft der LEDs zu testen.
 
 ![Platine IMU](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/Gyro2.jpg)
 
