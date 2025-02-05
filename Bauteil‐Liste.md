@@ -1,6 +1,6 @@
-Gehäuse:
+## Gehäuse:
 
-Anschluss-Buchsen
+### Anschluss-Buchsen
 
 2x Stecker und Buchse 12polig [GX20-12](https://de.aliexpress.com/item/1005008023748662.html?spm=a2g0o.productlist.main.73.2fd9106036cgdp&algo_pvid=ce87e75d-2523-4776-b93f-82351feea962&algo_exp_id=ce87e75d-2523-4776-b93f-82351feea962-36&pdp_npi=4%40dis%21EUR%214.15%212.49%21%21%214.20%212.52%21%402103890117387571729662806e30d1%2112000043294067107%21sea%21DE%211906866726%21X&curPageLogUid=piPs8u4C0aRr&utparam-url=scene%3Asearch%7Cquery_from%3A)
 
@@ -10,9 +10,27 @@ Anschluss-Buchsen
 
 1x Stiftgehäuse und Buchsengehäuse plus Stifte [Amp Superseal 2-polig](https://www.conrad.de/de/p/te-connectivity-buchsengehaeuse-kabel-amp-superseal-1-5mm-series-polzahl-gesamt-2-rastermass-6-mm-0-282080-1-1-st-749814.html?hk=SEM&WT.mc_id=google_pla&hk=SEM&utm_source=google&utm_medium=cpc&utm_campaign=DE+-+PMAX+-+NonBrand+-+HighSeller&utm_id=21937516534&gad_source=1&gclid=CjwKCAiAtYy9BhBcEiwANWQQL_rpcSgCzMoyXMTQXLPQo-uPVGxaWypPG1fuZNn1f75-UO6j8WSrAhoCAfAQAvD_BwE)
 
-Kabel
+### Kabel:
+
+Zuleitung Bedieneinheit: 
+* z.B. Lapp Kabel UNITRONIC® 100 CY 14x0,25
+
+Zuleitung IMU:
+* z.B. Lapp Kabel UNITRONIC® 100 CY 4x0,25
+
+Zuleitung Aktuator/ Stromversorgung: 
+* z.B. Lapp Kabel Ölflex Classic  2x1,5 oder 4x1,5
+
+
 
 HAT:
+
+Widerstände
+
+Kondensatoren
+
+Anschlussbuchsen:
+
 
 
 Bedieneinheit:
