@@ -9,5 +9,9 @@ Zusätzlich ist auf der Platine noch eine Möglichkeit enthalten, die Leitung f�
 
 ![Fertig bestückte Platine](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/HAT-Platine1.jpg)
 
- 
+Über die Anschlussklemmen können dann entsprechende Verbindungen zu IMU und Bedieneinheit realisiert werden. Schaaltpläne und Platinenlayouts befinden sich im Downloadbereich. 
+
+![Platine Bedieneinheit](https://github.com/moeritsen2/pypilot_obp/blob/3c2eeef3d26ede476c17918c71ef7ffeca896622/pics/IMG_2758.jpg)
+
+
 
